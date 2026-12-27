@@ -7,8 +7,8 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-transparent bg-white/90 backdrop-blur-sm">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5 md:px-8">
+    <header className="sticky top-0 z-50 w-full border-b border-transparent bg-white/90 backdrop-blur-sm">
+      <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-5 py-5 md:px-8">
         <a href="#top" className="text-sm tracking-wide text-neutral-900">
           {site.name}
         </a>

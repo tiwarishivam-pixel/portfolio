@@ -18,12 +18,14 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
   background: #ffffff;
   color: var(--foreground);
   font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: clip;
 }
 
 ::selection {
@@ -31,7 +33,16 @@ body {
   color: #ffffff;
 }
 
+section[id] {
+  scroll-margin-top: 88px;
+}
+
 .fade-up {
+  opacity: 1;
+  transform: none;
+}
+
+.fade-up.will-animate {
   opacity: 0;
   transform: translateY(18px);
   transition:
@@ -39,7 +50,7 @@ body {
     transform 700ms ease;
 }
 
-.fade-up.is-visible {
+.fade-up.will-animate.is-visible {
   opacity: 1;
   transform: translateY(0);
 }

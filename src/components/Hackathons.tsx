@@ -4,7 +4,7 @@ import { FadeIn } from "@/components/FadeIn";
 export function Hackathons() {
   return (
     <section id="hackathons" className="border-t border-neutral-100">
-      <div className="mx-auto max-w-6xl px-6 py-20 md:px-8 md:py-28">
+      <div className="mx-auto w-full max-w-6xl px-5 py-20 md:px-8 md:py-28">
         <FadeIn>
           <p className="text-xs uppercase tracking-[0.24em] text-neutral-500">
             Hackathons

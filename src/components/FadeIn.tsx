@@ -17,6 +17,15 @@ export function FadeIn({
     const node = ref.current;
     if (!node) return;
 
+    const rect = node.getBoundingClientRect();
+    const alreadyVisible = rect.top < window.innerHeight * 0.92;
+    if (alreadyVisible) {
+      node.classList.add("is-visible");
+      return;
+    }
+
+    node.classList.add("will-animate");
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {

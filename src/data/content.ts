@@ -105,7 +105,6 @@ export const projects: Project[] = [
     image: "/projects/launchlab.png",
     placeholder: "LAB",
     liveUrl: "https://launchlab-v2.vercel.app",
-    githubUrl: "https://github.com/tiwarishivam-pixel",
     sourceNote:
       "Public profile, local launchlab-v2 README, and live site launchlab-v2.vercel.app. No public GitHub repository named LaunchLab was found.",
   },
@@ -116,6 +115,7 @@ export const projects: Project[] = [
     description:
       "QR menu and table ordering for restaurants. Guests order from a table link, track kitchen status, and staff manage orders from kitchen and admin views.",
     tech: ["Next.js", "TypeScript", "Tailwind", "Supabase", "LangGraph"],
+    image: "/projects/placeholder-dine.svg",
     placeholder: "DINE",
     githubUrl: "https://github.com/tiwarishivam-pixel/dineScan",
     sourceNote:
@@ -192,7 +192,7 @@ export const experience = [
     role: "Full Stack Developer",
     org: "Shantabai",
     period: "2025",
-    detail: "Full-stack product development listed on the public profile.",
+    detail: "Full-stack product development for client and internal web platforms.",
   },
   {
     role: "Software Engineering Intern",
@@ -218,7 +218,7 @@ export const hackathons = [
     place: "Mumbai",
     date: "October 29, 2025",
     description:
-      "Built a multi-agent AI platform that simulates expert investors to guide new investors through stock-market decisions. A Top 50 finish is listed on the public profile and was not independently confirmed.",
+      "Built a multi-agent AI platform that simulates expert investors to guide new investors through stock-market decisions.",
     source: "Public profile; independent Top 50 listing not found",
   },
 ];
