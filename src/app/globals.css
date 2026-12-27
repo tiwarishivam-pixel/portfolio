@@ -42,17 +42,19 @@ section[id] {
   transform: none;
 }
 
-.fade-up.will-animate {
-  opacity: 0;
-  transform: translateY(18px);
-  transition:
-    opacity 700ms ease,
-    transform 700ms ease;
+.fade-up.is-visible {
+  animation: fade-up-in 700ms ease both;
 }
 
-.fade-up.will-animate.is-visible {
-  opacity: 1;
-  transform: translateY(0);
+@keyframes fade-up-in {
+  from {
+    opacity: 0.35;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -60,9 +62,11 @@ section[id] {
     scroll-behavior: auto;
   }
 
-  .fade-up {
+  .fade-up,
+  .fade-up.is-visible {
     opacity: 1;
     transform: none;
+    animation: none;
     transition: none;
   }
 }

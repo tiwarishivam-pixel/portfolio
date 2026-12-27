@@ -24,18 +24,16 @@ export function Hero() {
           </a>
         </FadeIn>
 
-        <FadeIn delay={120} className="justify-self-center lg:justify-self-end">
-          <div className="relative aspect-[4/5] w-full max-w-[260px] overflow-hidden rounded-[28px] bg-neutral-100 sm:max-w-[320px]">
-            <Image
-              src={site.portrait}
-              alt="Portrait of Shivam Tiwari"
-              fill
-              priority
-              className="object-cover"
-              sizes="320px"
-            />
-          </div>
-        </FadeIn>
+        <div className="flex justify-center lg:justify-end">
+          <Image
+            src={site.portrait}
+            alt="Portrait of Shivam Tiwari"
+            width={320}
+            height={400}
+            priority
+            className="h-auto w-[240px] rounded-[28px] object-cover sm:w-[320px]"
+          />
+        </div>
       </div>
     </section>
   );

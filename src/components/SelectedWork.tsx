@@ -19,7 +19,7 @@ export function SelectedWork() {
           const href = project.liveUrl ?? project.githubUrl ?? "#work";
           return (
             <FadeIn key={project.slug} delay={index * 60}>
-              <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-neutral-200 bg-white transition duration-300 hover:-translate-y-1 hover:border-neutral-300 hover:shadow-[0_18px_40px_rgba(17,17,17,0.06)]">
+              <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-neutral-200 bg-white opacity-100 transition duration-300 hover:-translate-y-1 hover:border-neutral-300 hover:shadow-[0_18px_40px_rgba(17,17,17,0.06)]">
                 <a href={href} target="_blank" rel="noreferrer" className="block">
                   <div className="relative aspect-[16/10] overflow-hidden bg-neutral-50">
                     {project.image ? (
@@ -41,7 +41,7 @@ export function SelectedWork() {
                   <p className="text-xs uppercase tracking-[0.16em] text-neutral-500">
                     {project.category}
                   </p>
-                  <h3 className="mt-2 text-xl text-neutral-950">{project.title}</h3>
+                  <h3 className="mt-2 text-xl font-medium text-neutral-950">{project.title}</h3>
                   <p className="mt-3 flex-1 text-sm leading-6 text-neutral-600">
                     {project.description}
                   </p>

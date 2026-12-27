@@ -17,15 +17,6 @@ export function FadeIn({
     const node = ref.current;
     if (!node) return;
 
-    const rect = node.getBoundingClientRect();
-    const alreadyVisible = rect.top < window.innerHeight * 0.92;
-    if (alreadyVisible) {
-      node.classList.add("is-visible");
-      return;
-    }
-
-    node.classList.add("will-animate");
-
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -33,7 +24,7 @@ export function FadeIn({
           observer.disconnect();
         }
       },
-      { threshold: 0.16, rootMargin: "0px 0px -40px 0px" },
+      { threshold: 0.12, rootMargin: "0px 0px -24px 0px" },
     );
 
     observer.observe(node);
