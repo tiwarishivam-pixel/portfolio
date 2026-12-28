@@ -6,11 +6,12 @@ import { Hero } from "@/components/Hero";
 import { Navbar } from "@/components/Navbar";
 import { OpenSource } from "@/components/OpenSource";
 import { SelectedWork } from "@/components/SelectedWork";
+import { SiteFooter } from "@/components/SiteFooter";
 import { Skills } from "@/components/Skills";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-white text-neutral-950">
+    <div className="site-shell">
       <Navbar />
       <main>
         <Hero />
@@ -22,9 +23,7 @@ export default function Home() {
         <OpenSource />
         <Contact />
       </main>
-      <footer className="border-t border-neutral-100 px-6 py-8 text-center text-sm text-neutral-500">
-        © {new Date().getFullYear()} Shivam Tiwari
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
-import { Instrument_Serif, Inter } from "next/font/google";
+import { Bricolage_Grotesque, Source_Sans_3 } from "next/font/google";
+import { ThemeProvider } from "@/components/ThemeProvider";
 import "./globals.css";
 
-const inter = Inter({
-  variable: "--font-inter",
+const display = Bricolage_Grotesque({
+  variable: "--font-display",
   subsets: ["latin"],
 });
 
-const instrument = Instrument_Serif({
-  variable: "--font-instrument",
+const body = Source_Sans_3({
+  variable: "--font-body",
   subsets: ["latin"],
-  weight: "400",
 });
 
 export const metadata: Metadata = {
@@ -19,15 +19,27 @@ export const metadata: Metadata = {
     "Portfolio of Shivam Tiwari, a software developer and AI engineer building production-grade AI systems, SaaS products, and automation workflows.",
 };
 
+const themeScript = `
+try {
+  var stored = localStorage.getItem("theme");
+  document.documentElement.dataset.theme = stored === "dark" ? "dark" : "light";
+} catch (e) {
+  document.documentElement.dataset.theme = "light";
+}
+`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={`${inter.variable} ${instrument.variable} antialiased`}>
-        {children}
+    <html lang="en" data-theme="light" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
+      <body className={`${display.variable} ${body.variable} antialiased`}>
+        <ThemeProvider>{children}</ThemeProvider>
       </body>
     </html>
   );

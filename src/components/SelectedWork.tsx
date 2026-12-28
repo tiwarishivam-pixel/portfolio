@@ -1,73 +1,69 @@
+"use client";
+
 import Image from "next/image";
-import { projects } from "@/data/content";
-import { FadeIn } from "@/components/FadeIn";
+import Link from "next/link";
+import { useState } from "react";
+import { projects, type ProjectCategory } from "@/data/content";
+
+const filters: Array<"All" | ProjectCategory> = [
+  "All",
+  "AI / RAG / Automation",
+  "Full-Stack SaaS",
+  "Tools & Utilities",
+];
 
 export function SelectedWork() {
+  const [active, setActive] = useState<(typeof filters)[number]>("All");
+  const visible =
+    active === "All" ? projects : projects.filter((project) => project.category === active);
+
   return (
     <section id="work" className="mx-auto w-full max-w-6xl px-5 py-20 md:px-8 md:py-28">
-      <FadeIn>
-        <p className="text-xs uppercase tracking-[0.24em] text-neutral-500">
-          Selected Work
-        </p>
-        <h2 className="mt-3 font-serif text-4xl text-neutral-950 md:text-5xl">
-          Recent projects
-        </h2>
-      </FadeIn>
+      <h2 className="display text-4xl text-[var(--ink)] md:text-5xl">Selected work</h2>
+      <p className="mt-4 max-w-2xl text-base leading-7 text-[var(--muted)]">
+        Eight shipped projects across AI systems, SaaS products, and tools. Open a project for the case page.
+      </p>
 
-      <div className="mt-12 grid gap-8 md:grid-cols-2 xl:grid-cols-3">
-        {projects.map((project, index) => {
-          const href = project.liveUrl ?? project.githubUrl ?? "#work";
-          return (
-            <FadeIn key={project.slug} delay={index * 60}>
-              <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-neutral-200 bg-white opacity-100 transition duration-300 hover:-translate-y-1 hover:border-neutral-300 hover:shadow-[0_18px_40px_rgba(17,17,17,0.06)]">
-                <a href={href} target="_blank" rel="noreferrer" className="block">
-                  <div className="relative aspect-[16/10] overflow-hidden bg-neutral-50">
-                    {project.image ? (
-                      <Image
-                        src={project.image}
-                        alt={`${project.title} preview`}
-                        fill
-                        className="object-cover object-top transition duration-500 group-hover:scale-[1.03]"
-                        sizes="(min-width: 1280px) 360px, (min-width: 768px) 45vw, 100vw"
-                      />
-                    ) : (
-                      <div className="flex h-full items-center justify-center text-sm tracking-[0.2em] text-neutral-400">
-                        {project.placeholder}
-                      </div>
-                    )}
+      <div className="mt-8 flex flex-wrap gap-2">
+        {filters.map((filter) => (
+          <button
+            key={filter}
+            type="button"
+            className={`theme-toggle ${active === filter ? "bg-[var(--ink)] text-[var(--bg)]" : ""}`}
+            onClick={() => setActive(filter)}
+          >
+            {filter}
+          </button>
+        ))}
+      </div>
+
+      <div className="mt-10 grid gap-8 md:grid-cols-2">
+        {visible.map((project) => (
+          <article key={project.slug} className="border border-[var(--line)] bg-[var(--surface)]">
+            <Link href={`/work/${project.slug}`} className="block no-underline">
+              <div className="project-media">
+                {project.image ? (
+                  <Image
+                    src={project.image}
+                    alt={`${project.title} preview`}
+                    fill
+                    className="object-cover object-top"
+                    sizes="(min-width: 768px) 45vw, 100vw"
+                  />
+                ) : (
+                  <div className="flex h-full items-center justify-center text-sm tracking-[0.16em] text-[var(--muted)]">
+                    {project.placeholder}
                   </div>
-                </a>
-                <div className="flex flex-1 flex-col px-5 py-5">
-                  <p className="text-xs uppercase tracking-[0.16em] text-neutral-500">
-                    {project.category}
-                  </p>
-                  <h3 className="mt-2 text-xl font-medium text-neutral-950">{project.title}</h3>
-                  <p className="mt-3 flex-1 text-sm leading-6 text-neutral-600">
-                    {project.description}
-                  </p>
-                  <div className="mt-4 flex flex-wrap gap-2">
-                    {project.tech.map((item) => (
-                      <span
-                        key={item}
-                        className="rounded-full border border-neutral-200 px-2.5 py-1 text-[11px] text-neutral-600"
-                      >
-                        {item}
-                      </span>
-                    ))}
-                  </div>
-                  <a
-                    href={href}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="mt-5 text-sm tracking-wide text-neutral-950"
-                  >
-                    View Case Study →
-                  </a>
-                </div>
-              </article>
-            </FadeIn>
-          );
-        })}
+                )}
+              </div>
+              <div className="px-5 py-5">
+                <p className="text-sm text-[var(--muted)]">{project.category}</p>
+                <h3 className="display mt-2 text-3xl text-[var(--ink)]">{project.title}</h3>
+                <p className="mt-3 text-sm leading-6 text-[var(--muted)]">{project.description}</p>
+              </div>
+            </Link>
+          </article>
+        ))}
       </div>
     </section>
   );

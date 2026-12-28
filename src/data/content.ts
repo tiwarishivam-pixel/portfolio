@@ -264,7 +264,7 @@ export const hackathons = [
     name: "TechCrafters Hackathon",
     result: "Winner",
     place: "SLRTCE, Mumbai",
-    date: "Confirmed by Shivam Tiwari",
+    date: "",
     description:
       "Winner of the TechCrafters Hackathon.",
   },
