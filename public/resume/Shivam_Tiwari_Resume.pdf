@@ -1,0 +1,175 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3387 >>
+stream
+BT
+/F1 11 Tf
+50 760 Td
+14 TL
+/F2 18 Tf
+(SHIVAM TIWARI) Tj
+T*
+/F1 10 Tf
+(Software Developer  |  Mumbai, Maharashtra  |  shivam810414@gmail.com) Tj
+T*
+/F1 10 Tf
+(linkedin.com/in/shivamtiwaridev  |  github.com/tiwarishivam-pixel  |  x.com/ig_shivamtiwari) Tj
+T*
+/F1 10 Tf
+() Tj
+T*
+/F2 12 Tf
+(PROFESSIONAL SUMMARY) Tj
+T*
+/F1 10 Tf
+(Final-year B.Tech Computer Engineering student \(2027 batch, CGPA 8.4\) with hands-on depth in AI) Tj
+T*
+/F1 10 Tf
+(engineering: document-grounded RAG systems, support agents with tool use and evals, and a LangGraph) Tj
+T*
+/F1 10 Tf
+(coding agent, alongside internships. Builds, deploys, and iterates on production-minded software.) Tj
+T*
+/F1 10 Tf
+() Tj
+T*
+/F2 12 Tf
+(TECHNICAL SKILLS) Tj
+T*
+/F1 10 Tf
+(Languages: Python, JavaScript, TypeScript, C++ \(OOP\)) Tj
+T*
+/F1 10 Tf
+(AI / ML: RAG, LLM integration \(OpenAI, Claude, Gemini\), LangChain, LangGraph, AI agents, evals,) Tj
+T*
+/F1 10 Tf
+(Whisper ASR, LoRA / PEFT fine-tuning, n8n, voice agents \(Vapi\)) Tj
+T*
+/F1 10 Tf
+(Web & Backend: FastAPI, Node.js, Express.js, REST APIs, React.js, Next.js, Tailwind CSS, WebSockets) Tj
+T*
+/F1 10 Tf
+(Databases: PostgreSQL, MySQL, Redis, Prisma, Supabase) Tj
+T*
+/F1 10 Tf
+(Tools: Git, GitHub, Docker, Postman, Vercel, Twilio, Razorpay, NextAuth) Tj
+T*
+/F1 10 Tf
+() Tj
+T*
+/F2 12 Tf
+(INTERNSHIPS) Tj
+T*
+/F1 10 Tf
+(Software Engineering Intern - Buddy2Buddy Services Pvt. Ltd., Mumbai    Jan 2026 - Present) Tj
+T*
+/F1 10 Tf
+(- Building the web and mobile MVP of a live platform on a shared backend, with Next.js for the) Tj
+T*
+/F1 10 Tf
+(  public site and admin panel.) Tj
+T*
+/F1 10 Tf
+(- Implemented Razorpay online payments with held funds, Google / email authentication, and) Tj
+T*
+/F1 10 Tf
+(  role-based user accounts.) Tj
+T*
+/F1 10 Tf
+(- Translated business requirements into technical specs; owned testing, deployment, and maintenance.) Tj
+T*
+/F1 10 Tf
+() Tj
+T*
+/F1 10 Tf
+(Machine Learning Intern - Edunet Foundation    Jun 2025 - Aug 2025) Tj
+T*
+/F1 10 Tf
+(- Built, trained, and evaluated machine learning models in Python on real-world datasets.) Tj
+T*
+/F1 10 Tf
+(- Cleaned and pre-processed data, tuned models, and documented results for review.) Tj
+T*
+/F1 10 Tf
+() Tj
+T*
+/F2 12 Tf
+(PROJECTS) Tj
+T*
+/F1 10 Tf
+(RAG Chatbot - Document Q&A with Page Citations    github.com/tiwarishivam-pixel/rag-bot) Tj
+T*
+/F1 10 Tf
+(- Upload PDFs, ask questions, and get answers cited to the source filename and page.) Tj
+T*
+/F1 10 Tf
+(RAG Support Agent - Grounded Answers, Tool Use & Evals    github.com/tiwarishivam-pixel/rag-support-agent) Tj
+T*
+/F1 10 Tf
+(- Policy answers grounded in a knowledge base, with tool use, citations, and a deterministic eval suite.) Tj
+T*
+/F1 10 Tf
+(RepoForge - AI Coding Agent    github.com/tiwarishivam-pixel/repoforge) Tj
+T*
+/F1 10 Tf
+(- LangGraph agent that explores a codebase, implements a requirement, then commits and pushes.) Tj
+T*
+/F1 10 Tf
+() Tj
+T*
+/F2 12 Tf
+(EDUCATION) Tj
+T*
+/F1 10 Tf
+(B.Tech in Computer Engineering - Shree L. R. Tiwari College of Engineering, University of Mumbai) Tj
+T*
+/F2 12 Tf
+(2023 - 2027    CGPA: 8.4 / 10) Tj
+T*
+/F1 10 Tf
+() Tj
+T*
+/F2 12 Tf
+(ACHIEVEMENTS) Tj
+T*
+/F1 10 Tf
+(- Hackathon winner: Error 404 Hackathon \(Senri AI\) and TechCrafters Hackathon.) Tj
+T*
+/F1 10 Tf
+(- Mumbai Hacks Top 50.) Tj
+T*
+/F1 10 Tf
+(- Founder, APEX Community: Mumbai tech community running hackathons and workshops.) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003690 00000 n 
+0000003760 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3835
+%%EOF

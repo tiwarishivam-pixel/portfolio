@@ -2,25 +2,28 @@ export const site = {
   name: "Shivam Tiwari",
   subtitle: "Software Developer & AI Engineer",
   location: "Mumbai",
+  email: "shivam810414@gmail.com",
   github: "https://github.com/tiwarishivam-pixel",
-  x: "https://x.com/_shivamtiwari9",
-  xHandle: "@_shivamtiwari9",
+  linkedin: "https://www.linkedin.com/in/shivamtiwaridev",
+  x: "https://x.com/ig_shivamtiwari",
+  xHandle: "@ig_shivamtiwari",
+  resume: "/resume/Shivam_Tiwari_Resume.pdf",
   portrait: "/images/portrait.jpg",
   heroBio:
     "Focused on building production-grade AI systems, scalable SaaS products, and high-impact automation workflows (Next.js, TypeScript, FastAPI, LangGraph, n8n, etc.).",
   about: [
-    "I am a full-time freelance developer who builds end-to-end products from idea to production. I specialize in AI systems, automation, and scalable web platforms.",
-    "My work spans LLM applications, retrieval pipelines, agent workflows, and full-stack SaaS. I partner with startups and businesses to ship products that connect a clear interface with a reliable backend.",
+    "I am a final-year B.Tech Computer Engineering student at the University of Mumbai, and I build end-to-end products from idea to production. I specialize in AI systems, automation, and scalable web platforms.",
+    "My work spans LLM applications, retrieval pipelines, agent workflows, and full-stack SaaS. I build document-grounded assistants, tool-using agents, and products that connect a clear interface with a reliable backend.",
     "I care about lean delivery: production-grade architecture, measurable automation, and software that reduces operational overhead.",
   ],
 };
 
 export const navItems = [
-  { href: "#work", label: "Work" },
-  { href: "#about", label: "About" },
-  { href: "#skills", label: "Skills" },
-  { href: "#experience", label: "Experience" },
-  { href: "#contact", label: "Contact" },
+  { href: "/#work", label: "Work" },
+  { href: "/#about", label: "About" },
+  { href: "/#skills", label: "Skills" },
+  { href: "/#experience", label: "Experience" },
+  { href: "/#contact", label: "Contact" },
 ] as const;
 
 export type ProjectCategory =
@@ -33,9 +36,16 @@ export type Project = {
   title: string;
   category: ProjectCategory;
   description: string;
+  detail: string[];
   tech: string[];
   image?: string;
   placeholder: string;
+  /**
+   * Demo video for the project page.
+   * Leave empty until a video exists. Use a site path such as "/videos/senri-ai.mp4"
+   * or a full URL. When empty, the page shows the screenshot or placeholder.
+   */
+  video?: string;
   liveUrl?: string;
   githubUrl?: string;
   sourceNote: string;
@@ -48,9 +58,14 @@ export const projects: Project[] = [
     category: "AI / RAG / Automation",
     description:
       "Multi-document PDF and contract assistant with hybrid BM25 + ChromaDB search, FlashRank re-ranking, LangGraph routing, and retrieval faithfulness evaluation.",
+    detail: [
+      "DocScope RAG is a multi-document assistant for PDFs and contracts.",
+      "It combines BM25 and ChromaDB search, FlashRank re-ranking, LangGraph routing, and retrieval faithfulness evaluation.",
+    ],
     tech: ["Python", "LangGraph", "ChromaDB", "BM25", "RAG"],
     image: "/projects/placeholder-rag.svg",
     placeholder: "RAG",
+    video: "",
     githubUrl: "https://github.com/tiwarishivam-pixel/docscope-rag",
     sourceNote:
       "GitHub description for tiwarishivam-pixel/docscope-rag. No Vercel homepage is published.",
@@ -61,9 +76,14 @@ export const projects: Project[] = [
     category: "AI / RAG / Automation",
     description:
       "Missed-call recovery for a dental clinic. Instant text-back, LangGraph lead qualification, IST slot booking, and a Next.js dashboard over FastAPI.",
+    detail: [
+      "SmileCare Speed-to-Lead recovers missed calls for a dental clinic.",
+      "It sends an instant text-back, qualifies the lead with LangGraph, books IST slots, and shows the pipeline in a Next.js dashboard over FastAPI.",
+    ],
     tech: ["Next.js", "FastAPI", "LangGraph", "Twilio", "SQLite"],
     image: "/projects/placeholder-speed.svg",
     placeholder: "STL",
+    video: "",
     githubUrl: "https://github.com/tiwarishivam-pixel/speed-to-lead",
     sourceNote:
       "README and GitHub description for tiwarishivam-pixel/speed-to-lead.",
@@ -74,9 +94,14 @@ export const projects: Project[] = [
     category: "AI / RAG / Automation",
     description:
       "Hands-free voice practice for respectful care conversations with a fictional resident. Local speech recognition, optional Claude interpretation, and evidence-based feedback.",
+    detail: [
+      "Care Conversation Simulator is hands-free voice practice for respectful care conversations with a fictional resident.",
+      "It uses local speech recognition, optional Claude interpretation, and evidence-based feedback.",
+    ],
     tech: ["Next.js", "Web Speech API", "Claude", "TypeScript"],
     image: "/projects/placeholder-care.svg",
     placeholder: "CARE",
+    video: "",
     githubUrl: "https://github.com/tiwarishivam-pixel/care-conversation-simulator",
     sourceNote:
       "GitHub description plus local README. The public GitHub repo is currently empty.",
@@ -87,13 +112,18 @@ export const projects: Project[] = [
     category: "Full-Stack SaaS",
     description:
       "AI career intelligence platform with resume optimization, mock interviews, and contextual career guidance. Built as the Error 404 hackathon project.",
+    detail: [
+      "Senri AI is an AI career intelligence platform with resume optimization, mock interviews, and contextual career guidance.",
+      "It was built as the Error 404 hackathon project.",
+    ],
     tech: ["JavaScript", "LLM workflows", "Agentic automation"],
     image: "/projects/senri.png",
     placeholder: "SENRI",
+    video: "",
     liveUrl: "https://senri-ai-final.vercel.app",
     githubUrl: "https://github.com/tiwarishivam-pixel/senri-ai",
     sourceNote:
-      "GitHub repo senri-ai. Live demo confirmed at senri-ai-final.vercel.app. Listed homepage placement-ai-chi.vercel.app currently returns 404.",
+      "GitHub repo senri-ai. Live demo confirmed at senri-ai-final.vercel.app.",
   },
   {
     slug: "launchlab",
@@ -101,9 +131,14 @@ export const projects: Project[] = [
     category: "Full-Stack SaaS",
     description:
       "Text-to-app platform that turns natural language prompts into live React interfaces, with iterative editing, preview, and refinement.",
+    detail: [
+      "LaunchLab turns natural language prompts into live React interfaces.",
+      "The flow supports iterative editing, preview, and refinement.",
+    ],
     tech: ["Next.js", "TypeScript", "Claude", "Prisma", "PostgreSQL"],
     image: "/projects/launchlab.png",
     placeholder: "LAB",
+    video: "",
     liveUrl: "https://launchlab-v2.vercel.app",
     sourceNote:
       "Public profile, local launchlab-v2 README, and live site launchlab-v2.vercel.app. No public GitHub repository named LaunchLab was found.",
@@ -114,9 +149,14 @@ export const projects: Project[] = [
     category: "Full-Stack SaaS",
     description:
       "QR menu and table ordering for restaurants. Guests order from a table link, track kitchen status, and staff manage orders from kitchen and admin views.",
+    detail: [
+      "DineScan is QR menu and table ordering for restaurants.",
+      "Guests order from a table link and track kitchen status. Staff manage orders from kitchen and admin views.",
+    ],
     tech: ["Next.js", "TypeScript", "Tailwind", "Supabase", "LangGraph"],
     image: "/projects/placeholder-dine.svg",
     placeholder: "DINE",
+    video: "",
     githubUrl: "https://github.com/tiwarishivam-pixel/dineScan",
     sourceNote:
       "README for tiwarishivam-pixel/dineScan. No homepage is set. dinescan.vercel.app is a different product and was not used.",
@@ -127,9 +167,14 @@ export const projects: Project[] = [
     category: "Tools & Utilities",
     description:
       "Open-source Windows assistant that points to on-screen controls, teaches on a whiteboard, and explains interactive 3D models. Bring your own Anthropic API key.",
+    detail: [
+      "Spooky is an open-source Windows assistant.",
+      "It points to on-screen controls, teaches on a whiteboard, and explains interactive 3D models. It uses your own Anthropic API key.",
+    ],
     tech: ["Python", "PySide6", "Anthropic", "Voice"],
     image: "/projects/spooky-site.png",
     placeholder: "SPK",
+    video: "",
     liveUrl: "https://getspooky.vercel.app",
     githubUrl: "https://github.com/tiwarishivam-pixel/spooky-windows",
     sourceNote:
@@ -141,66 +186,70 @@ export const projects: Project[] = [
     category: "Tools & Utilities",
     description:
       "Local paper trading simulator for Indian equities and index derivatives, with candlestick charts, option strategies, and virtual portfolios.",
+    detail: [
+      "Taal Paper is a local paper trading simulator for Indian equities and index derivatives.",
+      "It includes candlestick charts, option strategies, and virtual portfolios.",
+    ],
     tech: ["Python", "SQLite", "JavaScript", "Canvas"],
     image: "/projects/paper-trading.png",
     placeholder: "TAAL",
+    video: "",
     githubUrl: "https://github.com/tiwarishivam-pixel/paper-trading",
     sourceNote:
       "README and GitHub description for tiwarishivam-pixel/paper-trading. Runs locally; no Vercel demo.",
   },
 ];
 
+export function getProject(slug: string) {
+  return projects.find((project) => project.slug === slug);
+}
+
 export const skills = [
   "TypeScript",
-  "Next.js",
+  "JavaScript",
   "Python",
-  "LangGraph",
-  "n8n",
-  "FastAPI",
-  "PostgreSQL",
-  "Docker",
+  "Next.js",
   "React",
-  "React Native",
-  "Prisma",
-  "Tailwind",
-  "Supabase",
-  "SQLite",
-  "MongoDB",
-  "Twilio",
-  "LangChain",
-  "ChromaDB",
+  "FastAPI",
   "Node.js",
+  "LangGraph",
+  "LangChain",
+  "RAG",
+  "n8n",
+  "PostgreSQL",
+  "Prisma",
+  "Supabase",
+  "Redis",
+  "Docker",
+  "Tailwind",
   "Claude",
+  "OpenAI",
+  "Twilio",
 ];
 
 export const experience = [
   {
-    role: "Founder & Full Stack Developer",
-    org: "Buddy2Buddy",
-    period: "2026 — Present",
-    detail:
-      "Building the product end to end, from interface and backend architecture to AI-assisted workflows.",
-  },
-  {
-    role: "Software Developer & AI Automation Engineer",
-    org: "Freelance",
-    period: "2024 — Present",
-    detail:
-      "Delivering SaaS products, mobile and web apps, and automation systems for startups and businesses.",
-  },
-  {
-    role: "Full Stack Developer",
-    org: "Shantabai",
-    period: "2025",
-    detail: "Full-stack product development for client and internal web platforms.",
-  },
-  {
     role: "Software Engineering Intern",
-    org: "Compozant",
-    period: "Dec 2024 — Jan 2025",
-    detail: "Software engineering internship, including Android assignment work.",
+    org: "Buddy2Buddy Services Pvt. Ltd.",
+    period: "Jan 2026 — Present",
+    detail:
+      "Building the web and mobile MVP on a shared backend, with Next.js for the public site and admin panel, plus payments, authentication, and role-based accounts.",
+  },
+  {
+    role: "Machine Learning Intern",
+    org: "Edunet Foundation",
+    period: "Jun 2025 — Aug 2025",
+    detail:
+      "Built, trained, and evaluated machine learning models in Python, including data cleaning, tuning, and documented results.",
   },
 ];
+
+export const education = {
+  school: "Shree L. R. Tiwari College of Engineering, University of Mumbai",
+  degree: "B.Tech in Computer Engineering",
+  period: "2023 — 2027",
+  detail: "CGPA 8.4 / 10",
+};
 
 export const hackathons = [
   {
@@ -209,17 +258,23 @@ export const hackathons = [
     place: "Jai Hind College, Mumbai",
     date: "December 10–11, 2025",
     description:
-      "Won Error 404 by building Senri, an AI career development platform for assessments, resume analysis, interview practice, and personalized learning insights.",
-    source: "Public profile, LinkedIn post, and Unstop event listing",
+      "Won Error 404 by building Senri AI, an AI career development platform for assessments, resume analysis, interview practice, and personalized learning insights.",
+  },
+  {
+    name: "TechCrafters Hackathon",
+    result: "Winner",
+    place: "SLRTCE, Mumbai",
+    date: "Confirmed by Shivam Tiwari",
+    description:
+      "Winner of the TechCrafters Hackathon.",
   },
   {
     name: "Mumbai Hacks",
-    result: "Participant",
+    result: "Top 50",
     place: "Mumbai",
     date: "October 29, 2025",
     description:
-      "Built a multi-agent AI platform that simulates expert investors to guide new investors through stock-market decisions.",
-    source: "Public profile; independent Top 50 listing not found",
+      "Top 50 at Mumbai Hacks. Built a multi-agent AI platform that simulates expert investors to guide new investors through stock-market decisions.",
   },
 ];
 
