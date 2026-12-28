@@ -3,7 +3,7 @@ import { experience } from "@/data/content";
 export function Experience() {
   return (
     <section id="experience" className="border-t border-[var(--line)] bg-[var(--bg-wash)]">
-      <div className="mx-auto w-full max-w-6xl px-5 py-20 md:px-8 md:py-28">
+      <div className="mx-auto w-full max-w-6xl px-5 py-16 md:px-8 md:py-20">
         <h2 className="display text-4xl text-[var(--ink)]">Experience</h2>
         <div className="mt-10 divide-y divide-[var(--line)]">
           {experience.map((item) => (

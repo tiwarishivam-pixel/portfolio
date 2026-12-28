@@ -53,7 +53,7 @@ export default async function ProjectPage({
               src={project.image}
               alt={`${project.title} preview`}
               fill
-              className="object-cover object-top"
+              className="object-cover object-center"
               sizes="(min-width: 768px) 900px, 100vw"
             />
           ) : (
@@ -63,7 +63,7 @@ export default async function ProjectPage({
           )}
         </div>
         {!hasVideo ? (
-          <p className="mt-3 text-sm text-[var(--muted)]">Demo video coming soon.</p>
+          <p className="mt-3 text-sm text-[var(--muted)]">Project preview</p>
         ) : null}
 
         <div className="mt-10 max-w-3xl space-y-4 text-base leading-7 text-[var(--muted)]">

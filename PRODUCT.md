@@ -35,7 +35,7 @@ Visitors browse on desktop and mobile, often from a shared link. They scan the h
 ## Brand Commitments
 
 - Name: Shivam Tiwari
-- Portrait: real photo at `public/images/portrait.jpg`
+- Portrait: real photo cut out to a transparent background at `public/images/portrait-cutout.png`
 - User-pinned visual requirements: WebGL interface, a light/dark theme toggle, a light theme of white plus light blue, and the Daylight Studio direction.
 
 ## Evidence on Hand

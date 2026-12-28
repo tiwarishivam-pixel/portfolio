@@ -109,7 +109,97 @@ section[id] {
 .hero-stage {
   position: relative;
   overflow: hidden;
-  min-height: calc(100vh - 76px);
+}
+
+.portrait-cutout {
+  width: min(100%, 420px);
+  margin-inline: auto;
+  background: transparent;
+}
+
+.portrait-cutout img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: transparent;
+  filter: drop-shadow(14px 22px 26px rgba(16, 38, 60, 0.2));
+  -webkit-mask-image: linear-gradient(to bottom, #000 82%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 82%, transparent 100%);
+}
+
+html[data-theme="dark"] .portrait-cutout img {
+  filter: drop-shadow(14px 22px 26px rgba(0, 0, 0, 0.42));
+}
+
+.portrait-cutout-about {
+  width: min(100%, 280px);
+  margin-inline: 0;
+}
+
+@media (min-width: 1024px) {
+  .hero-stage .portrait-cutout {
+    width: min(100%, 460px);
+    margin-inline: 0 0 0 auto;
+  }
+}
+
+.work-rail {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.work-rail a {
+  display: block;
+  overflow: hidden;
+  text-decoration: none;
+  border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+  background: color-mix(in srgb, var(--bg) 72%, transparent);
+}
+
+.work-rail img {
+  width: 100%;
+  height: 118px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.work-rail span {
+  display: block;
+  padding: 10px 12px 12px;
+  color: var(--ink);
+  font-size: 0.92rem;
+  line-height: 1.3;
+}
+
+.profile-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 22px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.profile-facts span {
+  position: relative;
+  padding-left: 12px;
+}
+
+.profile-facts span::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 5px;
+  height: 5px;
+  background: var(--accent);
+}
+
+@media (max-width: 767px) {
+  .work-rail {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .btn {
@@ -151,7 +241,7 @@ section[id] {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: top;
+  object-position: center;
 }
 
 @media (prefers-reduced-motion: reduce) {

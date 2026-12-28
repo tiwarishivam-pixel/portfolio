@@ -3,12 +3,14 @@ import { site } from "@/data/content";
 export function Contact() {
   return (
     <section id="contact" className="border-t border-[var(--line)]">
-      <div className="mx-auto w-full max-w-6xl px-5 py-20 md:px-8 md:py-28">
+      <div className="mx-auto grid w-full max-w-6xl gap-10 px-5 py-16 md:grid-cols-[1.1fr_0.9fr] md:px-8 md:py-20">
+        <div>
         <h2 className="display text-5xl text-[var(--ink)] md:text-6xl">Let&apos;s work together</h2>
         <p className="mt-6 max-w-xl text-base leading-7 text-[var(--muted)]">
           Available for product work, AI systems, and automation builds. Email is the fastest way to start.
         </p>
-        <div className="mt-10 flex flex-col gap-4 text-lg">
+        </div>
+        <div className="flex flex-col gap-4 text-lg">
           <a href={`mailto:${site.email}`} className="w-fit underline underline-offset-8">
             {site.email}
           </a>

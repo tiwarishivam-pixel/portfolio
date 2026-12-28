@@ -103,7 +103,7 @@ The hero WebGL field reacts to the pointer. Reduced motion hides the canvas and 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep the real portrait visible in the hero on desktop and mobile.
+- **Do** keep the real portrait visible in the hero on desktop and mobile, with the photo background removed so the cutout sits on the page.
 - **Do** persist the theme choice and keep both themes readable.
 - **Do** fall back to the screenshot or placeholder when a project `video` field is empty.
 
